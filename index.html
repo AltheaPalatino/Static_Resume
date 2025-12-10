@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Static Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+<header>
+  <img src="img/Rimg.jpg" alt="Profile Photo">
+
+  <div class="header-text">
+    <h1>Althea Palatino</h1>
+    <p>Software Engineer</p>
+
+    <div class="socials">
+      <a href="https://www.facebook.com/althea.palatino.33/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/theapalatino/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://github.com/AltheaPalatino" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+  </div>
+</header>
+
+<!-- NAVIGATION BAR -->
+<nav>
+  <a onclick="showSection('about')">About Me</a>
+  <a onclick="showSection('skills')">Technical Skills</a>
+  <a onclick="showSection('projects')">Projects</a>
+  <a onclick="showSection('education')">Education</a>
+</nav>
+
+<div class="container">
+
+  <!-- ABOUT -->
+  <div id="about" class="section active">
+    <h2>About Me</h2>
+
+    <p>
+      I am a passionate software engineer who loves creating clean, functional systems.
+      I focus on web development, UI design, and building tools that make people’s work easier.
+      I always learn new technologies to improve my skills.
+    </p>
+
+    <ul>
+      <li>Interested in software development and UI design</li>
+      <li>Inspired by my family who motivates my growth</li>
+      <li>Life motto: “Keep learning, keep growing.”</li>
+      <li>Strengths: Problem-solving, focus, Adaptability, Leadership</li>
+      <li>Weaknesses: Perfectionism, Public Speaking</li>
+      <li>Greatest fear: Not reaching my full potential</li>
+      <li>Bucket list: Travel abroad, build a large-scale software project</li>
+    </ul>
+  </div>
+
+  <!-- SKILLS -->
+  <div id="skills" class="section">
+    <h2>Technical Skills</h2>
+
+    <h3>Programming Languages</h3>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>PHP</li>
+      <li>Python</li>
+      <li>Java</li>
+    </ul>
+
+    <h3>Frameworks</h3>
+    <ul>
+      <li>Bootstrap</li>
+      <li>React (basic)</li>
+    </ul>
+
+    <h3>Tools & Platforms</h3>
+    <ul>
+      <li>Git / GitHub</li>
+      <li>Sublime</li>
+      <li>VS Code</li>
+    </ul>
+
+    <h3>Databases</h3>
+    <ul>
+      <li>MySQL</li>
+    </ul>
+  </div>
+
+  <!-- PROJECTS -->
+  <div id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Makeup Appointment Scheduling System</h3>
+      <p>A complete booking system for managing clients and appointments.</p>
+      <p><strong>Tech Used:</strong> PHP, MySQL, HTML, CSS, JavaScript </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Brain Fog Monitoring System</h3>
+      <p>A rule-based system that detects and analyzes student behavior.</p>
+      <p><strong>Tech Used:</strong> HTML, CSS, JavaScript </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Order Management System</h3>
+      <p>A web-based application that manages product orders, tracks transactions, and organizes sales operations in a structured workflow.</p>
+      <p><strong>Tech Used:</strong> PHP, MySQL, JavaScript (Alpine.js), HTML, CSS </p>
+    </div>
+
+    <div class="project-card">
+      <h3>4-bit Binary Adder</h3>
+      <p>A digital circuit built using full adders.</p>
+      <p><strong>Tool:</strong> Logisim </p>
+    </div>
+
+    <div class="project-card">
+      <h3>2-to-1 Multiplexer</h3>
+      <p>A 4-bit multiplexer demonstrating signal selection.</p>
+      <p><strong>Tool:</strong> Logisim </p>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div id="education" class="section">
+    <h2>Education & Certifications</h2>
+
+    <h3>Bachelor’s Degree</h3>
+    <p>Bachelor of Science in Computer Science<br>
+       Emilio Aguinaldo College – Cavite<br>
+       2022 - 2026</p>
+
+    <h3>Senior High School</h3>
+    <p>Technical-Vocational-Livelihood Strand<br>
+       Emilio Aguinaldo College - Cavite<br>
+       2020 - 2022</p>
+
+    <h3>High School</h3>
+    <p>Upper Bicutan National High School<br>
+       2016 - 2020</p>
+
+    <h3>Certifications</h3>
+    <ul>
+      <li>On-the-Job Training (OJT)</li>
+      <li>Senior High School High Honor</li>
+    </ul>
+
+    <h3>Certificates Photo</h3>
+
+    <div class="cert-gallery">
+      <img src="img/OJTCert.jpg" alt="OJTCert">
+      <img src="img/SHSCert.jpg" alt="SHSCert">
+    </div>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+</footer>
+
+
+<script>
+  function showSection(sectionId) {
+    let sections = document.querySelectorAll(".section");
+    sections.forEach(sec => sec.classList.remove("active"));
+    document.getElementById(sectionId).classList.add("active");
+  }
+</script>
+
+</body>
+</html>
